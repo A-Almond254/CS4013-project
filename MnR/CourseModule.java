@@ -27,4 +27,21 @@ public class CourseModule
     {
         return title;
     }
+    /** Gets the stored Credits value
+     * @return the module's credits**/
+    public int  getCredits()
+    {
+        return  credits;
+    }
+    /** Gets module code
+     * @return the stored module's code
+     */
+    /**
+     * Gets the module code.
+     * @return the stored module code
+     */
+    public String getModuleCode()
+    {
+        return moduleCode;
+    }
 }
