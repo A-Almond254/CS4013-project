@@ -1,11 +1,11 @@
 /** Represents one student's grade in a module for a given academic year and semester. */
 public class ModuleResult
 {
-    private String academicYear;
-    private int semester;
-    private String studentId;
-    private String moduleCode;
-    private String grade;
+    private final String academicYear;
+    private final int semester;
+    private final String studentId;
+    private final String moduleCode;
+    private final String grade;
 
     /**
      * Creates a result for one student in one module.
