@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=NavigationManager
+comment1.params=
+comment1.target=NavigationManager()
+comment2.params=primaryStage
+comment2.target=void\ setStage(javafx.stage.Stage)
+comment3.params=root
+comment3.target=void\ navigateTo(javafx.scene.Parent)
+numComments=4

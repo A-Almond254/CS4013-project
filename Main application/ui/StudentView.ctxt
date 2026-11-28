@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=StudentView
+comment1.params=studentService
+comment1.target=StudentView(service.StudentService)
+comment2.params=
+comment2.target=void\ updateDisplay()
+comment3.params=
+comment3.target=javafx.scene.Parent\ getView()
+numComments=4
