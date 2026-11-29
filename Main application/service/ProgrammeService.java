@@ -16,6 +16,10 @@ public class ProgrammeService
 
     /**
      * Adds a programme to the system.
+     *
+     * @param programme the programme to add
+     * @throws IllegalArgumentException if the programme is null, its code is
+     *         blank, or a programme with the same code already exists
      */
     public void addProgramme(Programme programme)
     {
@@ -37,6 +41,9 @@ public class ProgrammeService
 
     /**
      * Finds a programme using its code. The match is case-sensitive.
+     *
+     * @param code the programme code to look for
+     * @return the matching programme, or {@code null} if none exists
      */
     public Programme findByCode(String code)
     {
@@ -52,6 +59,8 @@ public class ProgrammeService
 
     /**
      * Returns all programmes in the system.
+     *
+     * @return the list of programmes
      */
     public List<Programme> getProgrammes()
     {
