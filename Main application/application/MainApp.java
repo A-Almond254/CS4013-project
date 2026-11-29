@@ -4,6 +4,7 @@ import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+import service.ProgrammeService;
 import service.StudentService;
 import ui.DashboardView;
 import ui.NavigationManager;
@@ -23,7 +24,6 @@ public class MainApp extends Application
          * TEAM INTEGRATION POINT:
          *
          * Add:
-         * ProgrammeService
          * ModuleService
          * ResultService
          * TranscriptService
@@ -31,8 +31,11 @@ public class MainApp extends Application
          * CSVService
          */
 
+        ProgrammeService programmeService =
+                new ProgrammeService();
+
         StudentService studentService =
-                new StudentService();
+                new StudentService(programmeService);
 
         DashboardView dashboard =
                 new DashboardView(studentService);
