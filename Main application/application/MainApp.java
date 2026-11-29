@@ -6,6 +6,7 @@ import javafx.stage.Stage;
 
 import service.ProgrammeService;
 import service.StudentService;
+import service.CsvRepository;    
 import ui.DashboardView;
 import ui.NavigationManager;
 
@@ -36,6 +37,16 @@ public class MainApp extends Application
 
         StudentService studentService =
                 new StudentService(programmeService);
+        CsvRepository repo = new CsvRepository("csv-demo");
+        try
+        {
+            repo.loadProgrammes(programmeService);
+            repo.loadStudents(studentService, programmeService);
+        }
+        catch (java.io.IOException e)
+        {
+            System.err.println("Could not load CSV data: " + e.getMessage());
+        }
 
         DashboardView dashboard =
                 new DashboardView(studentService);
