@@ -1,4 +1,26 @@
-tService(ProgrammeService programmeService)
+package service;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import model.Programme;
+import model.Student;
+
+/**
+ * Manages students in the records system, including validation and
+ * registration on programmes.
+ */
+public class StudentService
+{
+    private final List<Student> students = new ArrayList<>();
+    private final ProgrammeService programmeService;
+
+    /**
+     * Creates a student service.
+     *
+     * @param programmeService the service used to check that programmes exist
+     */
+    public StudentService(ProgrammeService programmeService)
     {
         this.programmeService = programmeService;
     }
@@ -31,29 +53,7 @@ tService(ProgrammeService programmeService)
         students.add(student);
 
         /*
-         * TEAM INTEGRATION POINTpackage service;
-
-import java.util.ArrayList;
-import java.util.List;
-
-import model.Programme;
-import model.Student;
-
-/**
- * Manages students in the records system, including validation and
- * registration on programmes.
- */
-public class StudentService
-{
-    private final List<Student> students = new ArrayList<>();
-    private final ProgrammeService programmeService;
-
-    /**
-     * Creates a student service.
-     *
-     * @param programmeService the service used to check that programmes exist
-     */
-    public Studen
+         * TEAM INTEGRATION POINT
          *
          * Save student to CSV repository
          * when CSV functionality is completed.
