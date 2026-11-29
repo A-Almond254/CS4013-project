@@ -65,11 +65,7 @@ public class StudentView
              * Programme selected from ProgrammeService.
              */
 
-            Programme programme =
-                    new Programme(
-                            "TEMP",
-                            "Temporary Programme"
-                    );
+            Programme programme = null;
 
             Student student =
                     new Student(
