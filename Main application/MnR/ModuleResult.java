@@ -1,4 +1,6 @@
 package mnr;
+
+
 /** Represents one student's grade in a module for a given academic year and semester. */
 public class ModuleResult
 {

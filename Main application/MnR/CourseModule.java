@@ -1,4 +1,6 @@
 package mnr;
+
+
 //** Represents a university module. */
 public class CourseModule
 {
