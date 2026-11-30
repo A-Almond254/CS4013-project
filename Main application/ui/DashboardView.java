@@ -5,6 +5,7 @@ import javafx.scene.Parent;
 import javafx.scene.control.Button;
 import javafx.scene.layout.VBox;
 
+import service.ProgrammeService;
 import service.StudentService;
 
 public class DashboardView
@@ -12,10 +13,14 @@ public class DashboardView
     private VBox root;
 
     private StudentService studentService;
+    private ProgrammeService programmeService;
 
-    public DashboardView(StudentService studentService)
+    public DashboardView(
+            StudentService studentService,
+            ProgrammeService programmeService)
     {
         this.studentService = studentService;
+        this.programmeService = programmeService;
 
         root = new VBox(15);
         root.setPadding(new Insets(20));
@@ -40,35 +45,43 @@ public class DashboardView
 
         studentButton.setOnAction(e ->
                 NavigationManager.navigateTo(
-                        new StudentView(studentService)
-                                .getView()));
+                        new StudentView(
+                                studentService,
+                                programmeService)
+                                .getView()
+                ));
 
         /*
          * TEAM INTEGRATION POINT
          *
-         * Replace temporary actions with navigation to
-         * teammate's completed views once available.
+         * Connect to teammate views when available:
+         *
+         * ProgrammeView
+         * ModuleView
+         * ResultView
+         * TranscriptView
+         * ProgressionView
          */
 
-        programmeButton.setOnAction(e ->
-                System.out.println(
-                        "Programme View Not Yet Connected"));
+        programmeButton.setOnAction(
+            e -> System.out.println(
+                    "Programme View Not Yet Connected"));
 
-        moduleButton.setOnAction(e ->
-                System.out.println(
-                        "Module View Not Yet Connected"));
+        moduleButton.setOnAction(
+            e -> System.out.println(
+                    "Module View Not Yet Connected"));
 
-        resultButton.setOnAction(e ->
-                System.out.println(
-                        "Result View Not Yet Connected"));
+        resultButton.setOnAction(
+            e -> System.out.println(
+                    "Result View Not Yet Connected"));
 
-        transcriptButton.setOnAction(e ->
-                System.out.println(
-                        "Transcript View Not Yet Connected"));
+        transcriptButton.setOnAction(
+            e -> System.out.println(
+                    "Transcript View Not Yet Connected"));
 
-        progressionButton.setOnAction(e ->
-                System.out.println(
-                        "Progression View Not Yet Connected"));
+        progressionButton.setOnAction(
+            e -> System.out.println(
+                    "Progression View Not Yet Connected"));
 
         root.getChildren().addAll(
                 studentButton,
