@@ -17,5 +17,5 @@ This section adds students and programmes, registers students on programmes and 
   -'students.csv': 'id,name,programmeCode'
 
   ### Running the tests
-  Tests are in 'MAin application/test/StudentServiceTest.jaba' and use JUnit in VSCode, open the
+  Tests are in 'Main application/test/StudentServiceTest.java' and use JUnit in VSCode, open the
   Testing panel and run 'StudentServiceTest'.
